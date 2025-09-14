@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Invitación - Juventino & Valeria</title>
+  <style>
+    :root{
+      --accent:#2f6b5a;
+      --muted:#6b6b6b;
+      --gold: linear-gradient(90deg,#c9a44a,#f0d27a);
+      --bg:#fbfbfa;
+      font-family: 'Georgia', 'Times New Roman', serif;
+    }
+    html,body{height:100%;margin:0;background:var(--bg);color:#222}
+    .wrapper{max-width:900px;margin:18px auto;padding:18px;box-sizing:border-box}
+    .card{background:rgba(255,255,255,0.95);border-radius:14px;box-shadow:0 10px 30px rgba(20,20,20,0.08);overflow:hidden;border:1px solid rgba(0,0,0,0.03)}
+    .hero{display:flex;flex-direction:column-reverse}
+    .hero .visual{background-image:url('paleta.jpg');background-size:cover;background-position:center;height:220px;position:relative}
+    .hero .visual::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,0.0) 20%,rgba(255,255,255,0.85) 80%)}
+    .content{padding:28px}
+    h1{font-size:30px;margin:6px 0;color:var(--accent);letter-spacing:1px;text-align:center}
+    .names{font-size:28px;margin:8px 0;text-align:center;font-weight:700}
+    .meta{color:var(--muted);text-align:center;margin:6px 0;font-size:15px}
+    .section{margin-top:18px}
+    .lead{font-size:15px;line-height:1.5;color:#333}
+    .when{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:12px}
+    .when .box{background:linear-gradient(180deg,rgba(255,255,255,0.9),rgba(255,255,255,0.95));padding:14px;border-radius:10px;border:1px solid rgba(0,0,0,0.04);min-width:200px;text-align:center}
+    .when .box .date{font-weight:700;font-size:18px;color:var(--accent)}
+    .when .box .time{font-size:14px;color:var(--muted)}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:14px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;border:1px solid rgba(0,0,0,0.06);transition: all 0.3s ease;}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+    .btn.map{background:rgba(47,107,90,0.08);color:var(--accent)}
+    .btn.rsvp{background:linear-gradient(90deg,#c9a44a,#f0d27a);color:#fff}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+    .card-mini{background:rgba(250,250,250,0.9);padding:12px;border-radius:8px;border:1px solid rgba(0,0,0,0.03)}
+    footer{padding:18px;text-align:center;color:var(--muted);font-size:13px}
+    @media(min-width:720px){
+      .hero{flex-direction:row}
+      .hero .visual{width:40%;height:100%}
+      .content{width:60%;display:block;padding:36px}
+      .wrapper{padding:24px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="card">
+      <div class="hero">
+        <div class="visual" aria-hidden="true"></div>
+        <div class="content">
+          <h1>Nuestra boda</h1>
+          <p class="names">Juventino &amp; Valeria</p>
+          <p class="meta">15/11/2025 — Nos casamos</p>
+
+          <div class="section">
+            <p class="lead">Y tenemos el honor de invitarte a celebrar nuestro matrimonio.</p>
+            <p class="lead">El amor verdadero no se encuentra, se construye, y juntos hemos creado el nuestro.</p>
+
+            <div class="grid">
+              <div class="card-mini">
+                <strong>Con la bendición de nuestros padres</strong>
+                <p>Juventino Rojas &amp; Bernabé Poblano<br>Efigenia Vega &amp; Amalia Cuautle</p>
+              </div>
+              <div class="card-mini">
+                <strong>Nuestros padrinos de velación</strong>
+                <p>Óscar &amp; Aracely Meléndez</p>
+              </div>
+            </div>
+
+            <p class="lead" style="margin-top:12px">Dos caminos se unen para siempre en un solo corazón — nos llena de emoción compartir con ustedes el inicio de esta hermosa historia de amor.</p>
+          </div>
+
+          <div class="section">
+            <div class="when">
+              <div class="box">
+                <div class="date">Misa — 12:00 P.M.</div>
+                <div class="time">St Ann Church<br>481 Brewster St, Bridgeport, CT 06606</div>
+              </div>
+              <div class="box">
+                <div class="date">Recepción — 6:00 P.M.</div>
+                <div class="time">Warsaw Park<br>119 Pulaski Hwy, Ansonia, CT 06401</div>
+              </div>
+            </div>
+
+            <div class="actions">
+              <a class="btn map" href="https://www.google.com/maps/search/?api=1&query=St+Ann+Church+481+Brewster+St+Bridgeport+CT+06606" target="_blank" rel="noopener">Abrir Misa en Google Maps</a>
+              <a class="btn map" href="https://www.google.com/maps/search/?api=1&query=Warsaw+Park+119+Pulaski+Hwy+Ansonia+CT+06401" target="_blank" rel="noopener">Abrir Recepción en Google Maps</a>
+              <a class="btn rsvp" href="#" onclick="alert('Si quieres, puedo añadir un formulario de confirmación (RSVP) que guarde respuestas).')">Confirmar asistencia</a>
+            </div>
+          </div>
+
+          <footer>
+            <small>Gracias por acompañarnos — Juventino &amp; Valeria</small>
+          </footer>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
